@@ -1,0 +1,70 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Arena do Chute</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header-esportivo">
+        <div class="container container-header">
+            <a href="index.html" class="logo">
+                ARENA<span>DO</span>CHUTE
+            </a>
+            <nav id="nav-topo">
+                <ul>
+                    <li><a href="index.html">Brasileirão</a></li>
+                    <li><a href="#">Libertadores</a></li>
+       …
+[21:09, 2/20/2026] Matheus: /* Estilização do Formulário de Contato */
+.contato-container {
+    background: var(--branco);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.grupo-input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--preto-asfalto);
+}
+
+.grupo-input input, 
+.grupo-input select, 
+.grupo-input textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+}
+
+.grupo-input input:focus, 
+.grupo-input textarea:focus {
+    outline: none;
+    border-color: var(--verde-campo);
+    box-shadow: 0 0 5px rgba(26, 116, 49, 0.2);
+}
+
+.btn-esporte {
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-esporte:active {
+    transform: scale(0.98);
+}
+
+/* Destaque para o link ativo no menu */
+#nav-topo ul li a.active {
+    color: var(--amarelo-ouro);
+    border-bottom: 2px solid var(--amarelo-ouro);
+}

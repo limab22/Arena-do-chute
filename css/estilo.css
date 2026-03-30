@@ -1,0 +1,220 @@
+/* Variáveis de Identidade Visual */
+:root {
+    --verde-campo: #1a7431;
+    --verde-escuro: #0d3b19;
+    --amarelo-ouro: #f1c40f;
+    --branco: #ffffff;
+    --cinza-claro: #f4f7f6;
+    --preto-asfalto: #121212;
+    --fonte-titulos: 'Oswald', sans-serif;
+    --fonte-texto: 'Roboto', sans-serif;
+}
+
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--cinza-claro);
+    color: var(--preto-asfalto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Esportivo */
+.header-esportivo {
+    background-color: var(--preto-asfalto);
+    padding: 20px 0;
+    border-bottom: 5px solid var(--verde-campo);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--fonte-titulos);
+    font-size: 1.8rem;
+    color: var(--branco);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--verde-campo);
+    margin: 0 2px;
+}
+
+/* Menu de Navegação */
+#nav-topo ul {
+    display: flex;
+    list-style: none;
+}
+
+#nav-topo ul li {
+    margin-left: 25px;
+}
+
+#nav-topo ul li a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+#nav-topo ul li a:hover {
+    color: var(--amarelo-ouro);
+}
+
+/* Layout Principal */
+.headline {
+    margin: 30px 0;
+    text-align: left;
+}
+
+.headline h1 {
+    font-family: var(--fonte-titulos);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+.headline hr {
+    width: 60px;
+    border: 3px solid var(--verde-campo);
+    margin-top: 5px;
+}
+
+.layout-blog {
+    display: grid;
+    grid-template-columns: 1fr 350px; /* 1 parte flexível e 350px fixos para lateral */
+    gap: 40px;
+}
+
+/* Cards de Notícias */
+.post-card {
+    background: var(--branco);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.post-info {
+    padding: 25px;
+}
+
+.categoria-tag {
+    background: var(--verde-campo);
+    color: var(--branco);
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.post-info h3 {
+    font-family: var(--fonte-titulos);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+/* Sidebar e Widgets */
+.widget {
+    background: var(--branco);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 5px solid var(--verde-campo);
+}
+
+.widget h3 {
+    font-family: var(--fonte-titulos);
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.tabela-fake .time {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Menu Hamburger (Mobile) */
+#menu-hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+#menu-hamburger div {
+    width: 30px;
+    height: 3px;
+    background-color: var(--branco);
+    margin: 6px 0;
+    transition: 0.4s;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .layout-blog {
+        grid-template-columns: 1fr;
+    }
+
+    #nav-topo {
+        display: none; /* Esconde para o JS entrar em ação */
+    }
+
+    #menu-hamburger {
+        display: block;
+    }
+
+    /* Estilo do Menu Ativo via JS */
+    #nav-topo.menu-aberto {
+        display: block;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--preto-asfalto);
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    #nav-topo.menu-aberto ul {
+        flex-direction: column;
+    }
+
+    #nav-topo.menu-aberto ul li {
+        margin: 15px 0;
+    }
+}
